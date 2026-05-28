@@ -1,0 +1,6 @@
+{
+  "name": "SilentSOS",
+  "description": "SilentSOS is a highly secure, private note-taking application designed to look like a standard productivity app while quietly providing sub-surface domestic safety monitoring, AI distress detection, stealth panic modes, and secure emergency synchronization.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
